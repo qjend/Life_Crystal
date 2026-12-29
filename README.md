@@ -21,11 +21,11 @@ If you would like to contribute to this mod or submit a translation, please feel
 ## Translations
 🌍 Translation Progress %
 
-zh_cn 100%
+zh_cn ✅
 
-zh_hk 100%
+zh_hk ✅
 
-zh_tw 100%
+zh_tw ✅
 
 en_us 75%
 
